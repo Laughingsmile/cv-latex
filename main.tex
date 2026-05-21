@@ -1,0 +1,62 @@
+\documentclass[11pt,a4paper,sans]{moderncv}
+\moderncvstyle{classic}
+\moderncvcolor{blue}
+
+\usepackage[scale=0.78]{geometry}
+\usepackage{fontawesome5}
+\usepackage{lmodern}
+\usepackage[scaled]{helvet}
+\usepackage[hidelinks]{hyperref}
+
+\name{Weihao}{Li}
+\title{\Large{Undergraduate Student in Information Engineering, Shanghai University}}
+
+\email{207197443@qq.com}
+\social[github]{Laughingsmile}
+\extrainfo{\faGlobe \href{https://github.com/Laughingsmile}{\;https://github.com/Laughingsmile}}
+
+\begin{document}
+
+\makecvtitle
+
+\section{Education}
+\cventry{2024 -- Present}{Bachelor's Degree in Information Engineering}{Shanghai University}{Shanghai}{China}{
+\begin{itemize}
+    \item Relevant coursework: Machine Learning, Python Programming, Data Structures, Linear Algebra.
+    \item Current focus: machine learning fundamentals, Git/GitHub workflow, CI/CD, and model deployment.
+\end{itemize}
+}
+
+\section{Course Projects}
+\cventry{2026}{IMDB Sentiment Analysis with Neural Network}{Machine Learning Course Project}{}{}{
+\begin{itemize}
+    \item Built a sentiment classifier for IMDB movie reviews using TF-IDF text features and a PyTorch feedforward neural network.
+    \item Configured GitHub Actions to train the model automatically and upload model artifacts to Hugging Face.
+    \item Saved model weights, vectorizer, configuration, and evaluation metrics for reproducible deployment.
+    \item Repository: \href{https://github.com/Laughingsmile/imdb-sentiment-ci-cd}{\faGithub\ imdb-sentiment-ci-cd}
+\end{itemize}
+}
+
+\cventry{2026}{GitHub Actions CI/CD for Linear Regression}{Machine Learning Course Practice}{}{}{
+\begin{itemize}
+    \item Created a CI/CD pipeline that trains a linear regression model when the training dataset changes.
+    \item Used GitHub Actions to install dependencies, run the training script, generate model artifacts, and create GitHub Releases.
+    \item Practiced professional software workflow with Git, GitHub, branches, commits, Actions, and Releases.
+    \item Repository: \href{https://github.com/Laughingsmile/session2-practice-ci-cd}{\faGithub\ session2-practice-ci-cd}
+\end{itemize}
+}
+
+\section{Programming and Development Skills}
+\cvitem{Programming}{Python, Git, GitHub, SQL}
+\cvitem{Machine Learning}{NumPy, Pandas, Scikit-learn, PyTorch, Hugging Face}
+\cvitem{Tools}{VS Code, Jupyter Notebook, Google Colab, GitHub Actions}
+\cvitem{Development}{CI/CD workflow, model training scripts, basic model deployment}
+
+\section{Selected Learning Experience}
+\cvitem{Machine Learning}{Implemented and studied linear regression, logistic regression, neural networks, model selection, and evaluation metrics.}
+\cvitem{Engineering Practice}{Used GitHub repositories, pull requests, Actions, Releases, and Hugging Face Hub for course assignments.}
+
+\section{Languages}
+\cvdoubleitem{Chinese}{Native}{English}{Intermediate}{}
+
+\end{document}
